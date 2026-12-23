@@ -98,14 +98,22 @@ For another renderer, replace `boopify-react` in the install command with `boopi
 Use Node.js 22.13 or later. Install either or both developer tools in your project.
 
 ```sh
-npm install -D https://boopify.design/downloads/boopify-cli-0.2.0.tgz https://boopify.design/downloads/boopify-mcp-0.2.1.tgz
+npm install -D https://boopify.design/downloads/boopify-cli-0.2.0.tgz https://boopify.design/downloads/boopify-mcp-0.3.0.tgz
 npx --no-install boopify info camera
 ```
 
-The local MCP server can retrieve the 100 free icons without a token. For paid icons, export the files into your project using the CLI or the inspector and point your agent to the files. Keep your creator token out of MCP settings and chat.
+The local MCP server defaults to the 100 free icons. For the full library, sign in with an active creator seat and [create an AI agent token](https://boopify.design/account?tab=tools&connection=mcp). Set `BOOPIFY_MCP_TOKEN` in your editor’s environment and launch the installed server with the following command.
+
+```sh
+npx --no-install boopify-mcp --creator
+```
+
+Follow the [editor setup guide](https://boopify.design/docs/mcp?access=creator) for Codex, Claude Code, Cursor or VS Code. Keep the token value out of chat, settings files and source control. Figma and the CLI use a separate token.
+
+Try asking your agent to find Rocket and preview it in Enamel. Searches, previews and code examples leave your refund window intact. Retrieving a paid SVG, component or native file counts as an export. The first paid file ends the voluntary 14-day refund for the purchase. A creator can approve that first export in Tool access or make it in the inspector. Mandatory rights still apply.
 
 [CLI guide](https://boopify.design/docs/cli) · [MCP guide](https://boopify.design/docs/mcp)
 
 ## Licensed projects
 
-The free icons work without signing in. For additional icons, use the [inspector](https://boopify.design/library) or CLI from your licensed account and keep the exported assets in your app. Never embed a creator token in an app or public repository. The [Boopify license](LICENSE.md) covers the SDKs and artwork.
+The free icons work without signing in. For additional icons, use the [inspector](https://boopify.design/library), CLI or MCP server from your licensed account and keep the exported assets in your app. Never embed a creator token in an app or public repository. The [Boopify license](LICENSE.md) covers the SDKs and artwork.
