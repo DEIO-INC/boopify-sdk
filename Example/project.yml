@@ -1,0 +1,24 @@
+name: BoopifyDemo
+options:
+  deploymentTarget:
+    iOS: "16.0"
+packages:
+  Boopify:
+    path: ..
+targets:
+  BoopifyDemo:
+    type: application
+    platform: iOS
+    sources:
+      - path: BoopifyDemo.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.boopify.preview
+        SWIFT_VERSION: 5.0
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        CODE_SIGNING_ALLOWED: NO
+        TARGETED_DEVICE_FAMILY: "1,2"
+    dependencies:
+      - package: Boopify
