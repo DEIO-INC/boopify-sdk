@@ -98,9 +98,11 @@ For another renderer, replace `boopify-react` in the install command with `boopi
 Use Node.js 22.13 or later. Install either or both developer tools in your project.
 
 ```sh
-npm install -D https://boopify.design/downloads/boopify-cli-0.2.0.tgz https://boopify.design/downloads/boopify-mcp-0.2.0.tgz
+npm install -D https://boopify.design/downloads/boopify-cli-0.2.0.tgz https://boopify.design/downloads/boopify-mcp-0.2.1.tgz
 npx --no-install boopify info camera
 ```
+
+The local MCP server can retrieve the 100 free icons without a token. For paid icons, export the files into your project using the CLI or the inspector and point your agent to the files. Keep your creator token out of MCP settings and chat.
 
 [CLI guide](https://boopify.design/docs/cli) · [MCP guide](https://boopify.design/docs/mcp)
 
